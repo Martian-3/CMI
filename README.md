@@ -1,0 +1,2 @@
+# CMI
+CMI Kaggle competition
